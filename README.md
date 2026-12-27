@@ -129,6 +129,7 @@ English | [简体中文](./README-zh-CN.md)
 * [Codefresh](https://codefresh.io/) is a CI/CD platform for Docker/Kubernetes that has native [Monorepo support](https://codefresh.io/continuous-integration/using-codefresh-with-mono-repos/)
 * [CI/CD for Microservices Using Monorepos](https://web.archive.org/web/20201109012429/http://blog.shippable.com/ci/cd-of-microservices-using-mono-repos), a post describing a Shippable.com build designed for triggering builds specific to the microservice that has actually been modified and ones depending on it.
 * [Semaphore CI](https://semaphoreci.com) is a CI/CD platform with native [monorepo support](https://docs.semaphoreci.com/essentials/building-monorepo-projects/).
+* [testweave](https://github.com/Subzero-005/testweave) is an open-source CLI and GitHub Action that finds every project in a mixed-language monorepo (Jest, Vitest, Maven, Gradle, pytest), runs their tests with one command and merges the results into one report; `--changed` runs only the projects a branch touched.
 
 ### Code ownership
 
